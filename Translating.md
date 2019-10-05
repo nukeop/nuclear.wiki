@@ -1,6 +1,6 @@
 When adding translations, a few things need to be done:
- - add the json file with the correct name in app/locales and keep it empty
- - update the i18n script in package.json by adding your locale 
+ - add the json file with the correct name in `packages/app/app/locales` and keep it empty
+ - update the i18n script in `packages/app/package.json` by adding your locale 
 ```
 {
   ...
@@ -15,7 +15,7 @@ When adding translations, a few things need to be done:
 ```
 npm run i18n
 ```
- - edit the file common/settings.js to add your local in user's choice
+ - edit the file `packages/app/common/settings.js` to add your local in user's choice
 ```js
   {
     name: 'language',
@@ -27,7 +27,7 @@ npm run i18n
     default: undefined
   }
 ```
- - edit the app/i18n.js file
+ - edit the `packages/app/app/i18n.js` file
 ```js
 ...
 import en from './locales/en.json';
