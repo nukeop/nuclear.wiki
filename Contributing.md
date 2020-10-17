@@ -21,26 +21,14 @@ Install all dependencies using npm while being in your local folder :
 Make sure you're using the latest version of Node and NPM. To develop the project locally, you should only do:
 ```bash
 $ npm install
-$ npm run watch
+$ npm start
 ```
-This launches webpack. It watches local files for changes and rebuilds the project as needed. The project also has hot reload built in. And in another terminal window:
-```bash
-$ npm run electron:dev
-```
-This launches a development version of the program. Tmux is very useful here so you can keep an eye on all running processes.
+This launches a development version of the program.
 
----
-To run production version:
-
-```bash
-$ npm run build:dist
-$ npm run electron:prod
-```
 ---
 To build for current operating system:
 ```bash
-$ npm run build:dist
-$ npm run build:electron
+$ npm run build
 $ npm run pack
 ```
 
