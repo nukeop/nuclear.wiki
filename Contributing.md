@@ -34,7 +34,7 @@ $ npm run pack
 
 Instead of `pack` you can use `build:all` to build for all operating systems or `build:[system]` to build for a particular system (see package.json).
 
-In case of errors with dbus/mpris, try removing optional dependencies from package.json and node_modules.
+To run tests, use `npm test` in either project root or individual package directories.
 
 ## Linting
 We use ESLint for linting our sources. See `.eslintrc.js` for used rules.
@@ -45,9 +45,9 @@ Even if you have push rights on the nuclear repository, you should create a pers
 ## Pull Requests
 Please [issue a pull request](https://github.com/nukeop/nuclear/compare) when you feel your feature or fix is ready for merge. 
 
-To enable us to quickly review and accept your pull requests, always create one pull request per issue and link the issue in the pull request. Never merge multiple requests in one unless they have the same root cause. Be sure to follow our Coding Guidelines and keep code changes as small as possible. Avoid pure formatting changes to code that has not been modified otherwise. Pull requests should contain tests whenever possible.
-
 To avoid multiple pull requests resolving the same issue, let others know you are working on it by saying so in a comment.
+
+All pull request implementing new features should have tests verifying every new user interaction or every bug fixed. New visual components should have snapshot tests.
 
 ## Suggestions
 We're also interested in your feedback for the future of Nuclear. You can submit a suggestion or feature request through the [issue tracker](https://github.com/nukeop/nuclear/issues). To make this process more effective, we're asking that these include more information to help define them more clearly.
